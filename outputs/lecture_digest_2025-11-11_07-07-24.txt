@@ -1,0 +1,8 @@
+🎧 LECTURE DIGEST
+====================
+
+📝 TRANSCRIPT:
+Hello Google, how are you? Today I am going to explain the runtime error where the whisper transcription is failed. No text detected in the audio file. So the track box says that file C is the lecture digest source in UI streamlit.py.
+
+✍️ SUMMARY:
+No text detected in the audio file. So the track box says that file C is the lecture digest source in UI streamlit.py. Hello Google, how are you? Today I am going to explain the runtime error where the whisper transcription is failed. No text detected. in theAudio file. The track box said that fileC is the Lecture Digest Source. The Track Box said that File C is The Lecture digest Source in UI Streamlit. py. The Audio File said that The Lectures digest Source is C and the Audio File is C.

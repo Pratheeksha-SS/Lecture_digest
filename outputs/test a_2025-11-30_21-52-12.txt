@@ -1,0 +1,58 @@
+🎧 LECTURE DIGEST
+====================
+
+📘 TITLE: test a
+
+📝 TRANSCRIPT:
+Listen, read, repeat. I have my green card and I want to work. I will call one company. It is a small company. It is not a long way for my home. I think it is a nice place to work. I have the phone number. I will call today and ask about work. Work is a very important thing to find.
+
+✍️ SUMMARY:
+"I have my green card and I want to work. I will call one company. It is a small company," she says. "I think it is a nice place to work" "I will call today and ask about work. Work is a very important thing to find," she adds. "It is not a long way for my home." "I have the phone number. I have the call number," the woman says. 'It is a good company. I think it's a nice company'
+
+❓ QUESTIONS:
+[
+    {
+        "index": 7,
+        "sentence": "I will call today and ask about work.",
+        "label": "question"
+    }
+]
+
+💡 EXAMPLES:
+[
+    {
+        "index": 0,
+        "sentence": "Listen, read, repeat.",
+        "label": "example"
+    },
+    {
+        "index": 1,
+        "sentence": "I have my green card and I want to work.",
+        "label": "example"
+    },
+    {
+        "index": 3,
+        "sentence": "It is a small company.",
+        "label": "example"
+    },
+    {
+        "index": 4,
+        "sentence": "It is not a long way for my home.",
+        "label": "example"
+    },
+    {
+        "index": 5,
+        "sentence": "I think it is a nice place to work.",
+        "label": "example"
+    },
+    {
+        "index": 6,
+        "sentence": "I have the phone number.",
+        "label": "example"
+    },
+    {
+        "index": 8,
+        "sentence": "Work is a very important thing to find.",
+        "label": "example"
+    }
+]

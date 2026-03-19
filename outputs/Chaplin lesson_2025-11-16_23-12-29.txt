@@ -1,0 +1,202 @@
+🎧 LECTURE DIGEST
+====================
+
+📘 TITLE: Chaplin lesson
+
+📝 TRANSCRIPT:
+Sorry, but I don't want to be an emperor. That's not my business. I don't want to rule or conquer anyone. I should like to help everyone if possible. Jew, Gentile, Black Man, White. We all want to help one another. Human beings are like that. We want to live by each other's happiness, not each other's misery. We don't want to hate and despise one another. In this world there is room for everyone. And the good earth is rich and can provide for everyone. The way of life can be free and beautiful if we have lost the way. Greed has poisoned men's souls, has barricaded the world with hate, has goose stepped us into misery and bloodshed. We have developed speed but we have shut ourselves in. Machinery that gives us abundance has left us in want. Our knowledge has made us cynical, our cleverness hard and unkind. We think too much and we feel too little. More than machinery we need humanity. More than cleverness we need kindness and gentleness. Without these qualities life will be violent and all will be lost. The aeroplane and radio have brought us closer together. The very nature of these instruments cries out for the goodness in men. It is out for universal brotherhood, for the unity of us all. Even now my voice is reaching millions throughout the world. Millions of disparaging men, women and little children, victims of a system that makes men torture and in prison innocent people. To those who can hear me I say do not despair. The misery that is upon us now is but the passing of greed. The bitterness of men who fear the way of human progress. The hate of men will pass and dictators die and the power they took from the people will return to the people. And so long as men die, liberty will never perish. Soldiers, don't give yourselves to broods. Men who despise you, enslave you, who regiment your lives, tell you what to do, what to think, what to feel. To drill you, die at you, try you like cattle, use you as cannon fodder. Don't give yourselves to these unnatural men. Machine men with machine minds and machine hearts. You are not machines. You are not cattle, you are men. You have the love of humanity in your hearts. You don't hate. Only the unloved hate. The unloved and unnatural. Soldiers, don't fight for slavery. Fight for liberty. In the 17th chapter of Luke it is written, the kingdom of God is within man. Not one man, not a group of men, but in all men, in you. You the people have the power. The power to create machines. The power to create happiness. You the people have the power to make this life free and beautiful. To make this life a wonderful adventure. Then in the name of democracy, let us use that power. Let us all unite. Let us fight for a new world. A decent world that will give men a chance to work, that will give you for future and old age security. By the promise of these things, brutes have risen to power. But they lie. They do not fulfill that promise. They never will. They dictate us free themselves, but they enslave the people. Now let us fight to fulfill that promise. Let us fight to free the world. To do away with national barriers. To do away with greed, with hate and intolerance. Let us fight for a world of reason. A world where science and progress will lead to all men's happiness. Soldiers, in the name of democracy, let us all unite.
+
+✍️ SUMMARY:
+I don't want to be an emperor. That's not my business. I should like to help everyone if possible. Jew, Gentile, Black Man, White. We all want to help one another. In this world there is room for everyone. The way of life can be free and beautiful if we have lost the way. Machinery that gives us abundance has left us in want. Our knowledge has made us cynical, our cleverness hard and unkind. We think too much and we feel too little. The aeroplane and radio have brought us closer together. The very nature of these instruments cries out for the goodness in men. It is out for universal brotherhood, for the unity of us all. Even now my voice is reaching millions throughout the world. Millions of disparaging men, women and little children, victims of a system that makes men torture and in prison innocent people. To those who can hear me I say do not despair. The misery that is upon us now is but the passing of greed. The hate of men will pass and dictators die. Soldiers, don't fight for slavery. Fight for liberty. In the 17th chapter of Luke it is written, the kingdom of God is within man. Not one man, not a group of men, but in all men, in you. You the people have the power to make this life free and beautiful. Then in the name of democracy, let us use that power. Let us fight for a new world. A decent world that will give men a chance to work. By the promise of these things, brutes have risen to power. The unloved and unnatural. Soldiers, in the name of democracy, let us all unite. Let us fight to free the world. To do away with greed, with hate and intolerance. A world where science and progress will lead to all men's happiness. But they lie. They do not fulfill that promise. They never will. They dictate us free themselves, but they enslave the people. Now let us fight for a world of reason. And let us not let them stop us from doing our duty.
+
+❓ QUESTIONS:
+No questions detected
+
+💡 EXAMPLES:
+[
+    {
+        "index": 2,
+        "sentence": "I don't want to rule or conquer anyone.",
+        "label": "example"
+    },
+    {
+        "index": 4,
+        "sentence": "Jew, Gentile, Black Man, White.",
+        "label": "example"
+    },
+    {
+        "index": 5,
+        "sentence": "We all want to help one another.",
+        "label": "example"
+    },
+    {
+        "index": 6,
+        "sentence": "Human beings are like that.",
+        "label": "example"
+    },
+    {
+        "index": 7,
+        "sentence": "We want to live by each other's happiness, not each other's misery.",
+        "label": "example"
+    },
+    {
+        "index": 8,
+        "sentence": "We don't want to hate and despise one another.",
+        "label": "example"
+    },
+    {
+        "index": 9,
+        "sentence": "In this world there is room for everyone.",
+        "label": "example"
+    },
+    {
+        "index": 11,
+        "sentence": "The way of life can be free and beautiful if we have lost the way.",
+        "label": "example"
+    },
+    {
+        "index": 13,
+        "sentence": "We have developed speed but we have shut ourselves in.",
+        "label": "example"
+    },
+    {
+        "index": 15,
+        "sentence": "Our knowledge has made us cynical, our cleverness hard and unkind.",
+        "label": "example"
+    },
+    {
+        "index": 16,
+        "sentence": "We think too much and we feel too little.",
+        "label": "example"
+    },
+    {
+        "index": 18,
+        "sentence": "More than cleverness we need kindness and gentleness.",
+        "label": "example"
+    },
+    {
+        "index": 19,
+        "sentence": "Without these qualities life will be violent and all will be lost.",
+        "label": "example"
+    },
+    {
+        "index": 20,
+        "sentence": "The aeroplane and radio have brought us closer together.",
+        "label": "example"
+    },
+    {
+        "index": 23,
+        "sentence": "Even now my voice is reaching millions throughout the world.",
+        "label": "example"
+    },
+    {
+        "index": 24,
+        "sentence": "Millions of disparaging men, women and little children, victims of a system that makes men torture and in prison innocent people.",
+        "label": "example"
+    },
+    {
+        "index": 27,
+        "sentence": "The bitterness of men who fear the way of human progress.",
+        "label": "example"
+    },
+    {
+        "index": 28,
+        "sentence": "The hate of men will pass and dictators die and the power they took from the people will return to the people.",
+        "label": "example"
+    },
+    {
+        "index": 31,
+        "sentence": "Men who despise you, enslave you, who regiment your lives, tell you what to do, what to think, what to feel.",
+        "label": "example"
+    },
+    {
+        "index": 32,
+        "sentence": "To drill you, die at you, try you like cattle, use you as cannon fodder.",
+        "label": "example"
+    },
+    {
+        "index": 33,
+        "sentence": "Don't give yourselves to these unnatural men.",
+        "label": "example"
+    },
+    {
+        "index": 34,
+        "sentence": "Machine men with machine minds and machine hearts.",
+        "label": "example"
+    },
+    {
+        "index": 35,
+        "sentence": "You are not machines.",
+        "label": "example"
+    },
+    {
+        "index": 37,
+        "sentence": "You have the love of humanity in your hearts.",
+        "label": "example"
+    },
+    {
+        "index": 39,
+        "sentence": "Only the unloved hate.",
+        "label": "example"
+    },
+    {
+        "index": 40,
+        "sentence": "The unloved and unnatural.",
+        "label": "example"
+    },
+    {
+        "index": 42,
+        "sentence": "Fight for liberty.",
+        "label": "example"
+    },
+    {
+        "index": 46,
+        "sentence": "The power to create machines.",
+        "label": "example"
+    },
+    {
+        "index": 47,
+        "sentence": "The power to create happiness.",
+        "label": "example"
+    },
+    {
+        "index": 49,
+        "sentence": "To make this life a wonderful adventure.",
+        "label": "example"
+    },
+    {
+        "index": 51,
+        "sentence": "Let us all unite.",
+        "label": "example"
+    },
+    {
+        "index": 52,
+        "sentence": "Let us fight for a new world.",
+        "label": "example"
+    },
+    {
+        "index": 53,
+        "sentence": "A decent world that will give men a chance to work, that will give you for future and old age security.",
+        "label": "example"
+    },
+    {
+        "index": 58,
+        "sentence": "They dictate us free themselves, but they enslave the people.",
+        "label": "example"
+    },
+    {
+        "index": 60,
+        "sentence": "Let us fight to free the world.",
+        "label": "example"
+    },
+    {
+        "index": 61,
+        "sentence": "To do away with national barriers.",
+        "label": "example"
+    },
+    {
+        "index": 63,
+        "sentence": "Let us fight for a world of reason.",
+        "label": "example"
+    }
+]

@@ -1,0 +1,2 @@
+- [ ] Remove st.rerun() from email delete button in src/ui_streamlit.py
+- [ ] Remove st.rerun() from lecture delete button in src/ui_streamlit.py

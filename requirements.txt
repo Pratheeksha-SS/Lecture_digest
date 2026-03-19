@@ -1,0 +1,9 @@
+streamlit
+sounddevice
+scipy
+librosa
+soundfile
+noisereduce
+transformers
+torch
+faster-whisper

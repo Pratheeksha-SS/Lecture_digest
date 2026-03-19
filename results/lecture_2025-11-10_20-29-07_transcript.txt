@@ -1,0 +1,1 @@
+Lecture digest a record or upload your lecture,. transcribe it with whisper, summarize it and save the results. Select input method.
